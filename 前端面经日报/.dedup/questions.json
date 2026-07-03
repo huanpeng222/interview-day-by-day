@@ -1,0 +1,3607 @@
+{
+  "questions": [
+    {
+      "hash": "vite 比 webpack 快的核心原因",
+      "text": "Vite 比 Webpack 快的核心原因？",
+      "category": "工程化",
+      "firstSeen": "2026-06-01",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 2
+    },
+    {
+      "hash": "react 19 的 compiler 机制解决了什么问题",
+      "text": "React 19 的 Compiler 机制解决了什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 2
+    },
+    {
+      "hash": "一维数组转树形结构",
+      "text": "一维数组转树形结构",
+      "category": "算法",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动",
+        "美团"
+      ],
+      "count": 2
+    },
+    {
+      "hash": "手写 lru 缓存",
+      "text": "手写 LRU 缓存",
+      "category": "算法",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 2
+    },
+    {
+      "hash": "react 18/19 有哪些关键新特性",
+      "text": "React 18/19 有哪些关键新特性？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "京东",
+        "腾讯"
+      ],
+      "count": 2
+    },
+    {
+      "hash": "双 token 无感刷新 + 分页请求错乱怎么解决",
+      "text": "双 Token 无感刷新 + 分页请求错乱怎么解决？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "番茄",
+        "抖音",
+        "前端",
+        "腾讯",
+        "字节 TikTok",
+        "腾讯前端",
+        "字节抖音"
+      ],
+      "count": 2
+    },
+    {
+      "hash": "ai 工具生成的代码,如何做性能优化",
+      "text": "AI 工具生成的代码，如何做性能优化？",
+      "category": "AI",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "bfc 是什么?触发条件和应用场景",
+      "text": "BFC 是什么？触发条件和应用场景？",
+      "category": "CSS",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "composition api 和 react hooks 的异同",
+      "text": "Composition API 和 React Hooks 的异同？",
+      "category": "React",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "sse 和轮询有什么区别?ai 打字机效果怎么实现",
+      "text": "SSE 和轮询有什么区别？AI 打字机效果怎么实现？",
+      "category": "AI",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "tree shaking 是怎么确定哪些代码是冗余的",
+      "text": "Tree Shaking 是怎么确定哪些代码是冗余的？",
+      "category": "工程化",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "三栏布局的多种实现方式?flex:1 代表什么",
+      "text": "三栏布局的多种实现方式？flex:1 代表什么？",
+      "category": "CSS",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "事件循环——代码输出题",
+      "text": "事件循环——代码输出题",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "什么是 react server components(rsc)?和 client components 的核心区别",
+      "text": "什么是 React Server Components（RSC）？和 Client Components 的核心区别？",
+      "category": "React",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端 ai coding 相关,你怎么用 ai 辅助开发",
+      "text": "前端 AI Coding 相关，你怎么用 AI 辅助开发？",
+      "category": "AI",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何检测和优化 long task",
+      "text": "如何检测和优化 Long Task？",
+      "category": "性能",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写 promise.all",
+      "text": "手写 Promise.all",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写防抖函数(支持立即执行和取消",
+      "text": "手写防抖函数（支持立即执行和取消）",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写限制并发请求数的函数",
+      "text": "手写限制并发请求数的函数",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "虚拟列表的实现原理?如何防止滚动抖动",
+      "text": "虚拟列表的实现原理？如何防止滚动抖动？",
+      "category": "性能",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "首屏加载优化方案有哪些",
+      "text": "首屏加载优化方案有哪些？",
+      "category": "性能",
+      "firstSeen": "2026-06-01",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 场景下有哪些特殊的性能监控指标",
+      "text": "AI 场景下有哪些特殊的性能监控指标？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai 接口偶尔网络抖动,前端的重试机制该如何设计",
+      "text": "AI 接口偶尔网络抖动，前端的重试机制该如何设计？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai 流式输出过程中,markdown 标签被截断,前端如何处理渲染",
+      "text": "AI 流式输出过程中，Markdown 标签被截断，前端如何处理渲染？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "cjs 和 esm 在构建时 tree-shaking 的差异",
+      "text": "CJS 和 ESM 在构建时 Tree-Shaking 的差异？",
+      "category": "工程化",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "css 隐藏元素的多种方式对比",
+      "text": "CSS 隐藏元素的多种方式对比？",
+      "category": "CSS",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "event loop:宏任务/微任务执行顺序?node.js 与浏览器的区别",
+      "text": "Event Loop：宏任务/微任务执行顺序？Node.js 与浏览器的区别？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "http/2 多路复用原理?http/3 为什么用 quic(基于 udp",
+      "text": "HTTP/2 多路复用原理？HTTP/3 为什么用 QUIC（基于 UDP）？",
+      "category": "网络",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "jwt 登录和 sso 登录流程?401 和 403 的区别",
+      "text": "JWT 登录和 SSO 登录流程？401 和 403 的区别？",
+      "category": "网络",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 架构分为几个阶段?解决什么问题",
+      "text": "React Fiber 架构分为几个阶段？解决什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react server components(rsc)和 client components 的核心区别",
+      "text": "React Server Components（RSC）和 Client Components 的核心区别？",
+      "category": "React",
+      "firstSeen": "2026-06-02",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "v8 引擎的垃圾回收机制(新生代/老生代",
+      "text": "V8 引擎的垃圾回收机制（新生代/老生代）？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "weakmap 和 map 的区别?weakmap 解决了什么内存泄漏问题",
+      "text": "WeakMap 和 Map 的区别？WeakMap 解决了什么内存泄漏问题？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "webpack 迁移 vite/rspack 遇到什么坑",
+      "text": "Webpack 迁移 Vite/Rspack 遇到什么坑？",
+      "category": "工程化",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "usecallback 和 usememo 的区别?使用场景",
+      "text": "useCallback 和 useMemo 的区别？使用场景？",
+      "category": "React",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "淘天"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "什么是 rag?前端在整个流程中可以参与哪些工作",
+      "text": "什么是 RAG？前端在整个流程中可以参与哪些工作？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "十万级数据表格渲染?虚拟列表项高度不固定怎么算位置",
+      "text": "十万级数据表格渲染？虚拟列表项高度不固定怎么算位置？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "在 ai 聊天界面中,消息非常多时,如何保证滚动平滑且不卡顿",
+      "text": "在 AI 聊天界面中，消息非常多时，如何保证滚动平滑且不卡顿？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "如何优化 prompt engineering,减少前端请求的 token 消耗",
+      "text": "如何优化 Prompt Engineering，减少前端请求的 Token 消耗？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "如何统计页面的 long task",
+      "text": "如何统计页面的 Long Task？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-02",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何防止前端页面重复请求",
+      "text": "如何防止前端页面重复请求？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-02",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何防范 prompt injection 攻击",
+      "text": "如何防范 Prompt Injection 攻击？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "封装通用 ai chat 组件需要考虑哪些 props 和 slots",
+      "text": "封装通用 AI Chat 组件需要考虑哪些 Props 和 Slots？",
+      "category": "AI",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "带并发限制的异步调度器",
+      "text": "带并发限制的异步调度器",
+      "category": "算法",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "批量请求失败如何只弹一个 toast",
+      "text": "批量请求失败如何只弹一个 Toast？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-02",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "断点续传 + 秒传方案",
+      "text": "断点续传 + 秒传方案？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "深拷贝(处理循环引用 + map/set",
+      "text": "深拷贝（处理循环引用 + Map/Set）",
+      "category": "算法",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "阿里淘天"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "闭包经典题:settimeout + var/let 输出",
+      "text": "闭包经典题：setTimeout + var/let 输出",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-02",
+      "sources": [
+        "字节跳动",
+        "美团等多家"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai 接口偶尔抖动,前端重试机制怎么设计",
+      "text": "AI 接口偶尔抖动，前端重试机制怎么设计？",
+      "category": "AI",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 流式输出(sse / stream)前端如何实现\"打字机\"效果",
+      "text": "AI 流式输出（SSE / Stream）前端如何实现\"打字机\"效果？",
+      "category": "AI",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 长文本接口的并发与中止怎么处理",
+      "text": "AI 长文本接口的并发与中止怎么处理？",
+      "category": "AI",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "cjs vs esm 区别?为什么 esm 才能 tree-shaking",
+      "text": "CJS vs ESM 区别？为什么 ESM 才能 tree-shaking？",
+      "category": "工程化",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "css 实现翻牌效果(3d 翻转",
+      "text": "CSS 实现翻牌效果（3D 翻转）",
+      "category": "CSS",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "qps 达到峰值时前端怎么扛",
+      "text": "QPS 达到峰值时前端怎么扛？",
+      "category": "网络",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 19 的 `use` hook 是什么?和 `useeffect` 有什么区别",
+      "text": "React 19 的 `use` hook 是什么？和 `useEffect` 有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react compiler(编译器)是什么?还需要 usememo / usecallback 吗",
+      "text": "React Compiler（编译器）是什么？还需要 useMemo / useCallback 吗？",
+      "category": "React",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "server components 和 client components 怎么判断?项目怎么用",
+      "text": "Server Components 和 Client Components 怎么判断？项目怎么用？",
+      "category": "React",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "0.1 + 0.2 !== 0.3`,怎么解决?精确到分的金额计算应该怎么做",
+      "text": "`0.1 + 0.2 !== 0.3`，怎么解决？精确到分的金额计算应该怎么做？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "messagechannel` 是什么?前端有什么使用场景",
+      "text": "`MessageChannel` 是什么？前端有什么使用场景？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "proxy` 能监听到对象中嵌套对象的引用变化吗?为什么 vue3 用 proxy 还是手动递归",
+      "text": "`Proxy` 能监听到对象中嵌套对象的引用变化吗？为什么 Vue3 用 Proxy 还是手动递归？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "flex: 1` 的完整含义是什么?三个值分别代表什么",
+      "text": "`flex: 1` 的完整含义是什么？三个值分别代表什么？",
+      "category": "CSS",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "forwardref` 在 react 19 中变了",
+      "text": "`forwardRef` 在 React 19 中变了？",
+      "category": "React",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "is` 如何判空?空到底包含什么",
+      "text": "`is` 如何判空？空到底包含什么？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "useactionstate` 和 `usetransition` 有什么区别",
+      "text": "`useActionState` 和 `useTransition` 有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "cookie 都有哪些属性",
+      "text": "cookie 都有哪些属性？",
+      "category": "网络",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "一次性渲染 10 万条数据保证 60fps,怎么做",
+      "text": "一次性渲染 10 万条数据保证 60fps，怎么做？",
+      "category": "性能",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "不会冒泡的事件有哪些",
+      "text": "不会冒泡的事件有哪些？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端如何防止 prompt injection(提示词注入",
+      "text": "前端如何防止 Prompt Injection（提示词注入）？",
+      "category": "AI",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "多轮对话的上下文管理(token 限制)怎么做",
+      "text": "多轮对话的上下文管理（token 限制）怎么做？",
+      "category": "AI",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "大文件上传方案(分片 + 断点续传 + 秒传",
+      "text": "大文件上传方案（分片 + 断点续传 + 秒传）",
+      "category": "网络",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "实现 `deeppartial<t>` 和 `deepreadonly<t>",
+      "text": "实现 `DeepPartial<T>` 和 `DeepReadonly<T>`",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "应用如何做灰度发布",
+      "text": "应用如何做灰度发布？",
+      "category": "工程化",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "微前端为什么不用 iframe?qiankun 怎么做 js 隔离",
+      "text": "微前端为什么不用 iframe？qiankun 怎么做 JS 隔离？",
+      "category": "工程化",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "浏览器从输入 url 到页面渲染完成发生了什么?光栅化为什么交给 gpu",
+      "text": "浏览器从输入 URL 到页面渲染完成发生了什么？光栅化为什么交给 GPU？",
+      "category": "网络",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "移动端适配方案有哪些?rem / vw / px+媒体查询,怎么选",
+      "text": "移动端适配方案有哪些？rem / vw / px+媒体查询，怎么选？",
+      "category": "CSS",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "设计一套全站请求耗时统计工具",
+      "text": "设计一套全站请求耗时统计工具",
+      "category": "性能",
+      "firstSeen": "2026-06-04",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai agent 前端如何展示「工具调用过程」",
+      "text": "AI Agent 前端如何展示「工具调用过程」？",
+      "category": "AI",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 流式输出时,前端如何实现平滑打字机效果",
+      "text": "AI 流式输出时，前端如何实现平滑打字机效果？",
+      "category": "AI",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "mcp,function calling,普通 http api 有什么区别",
+      "text": "MCP、Function Calling、普通 HTTP API 有什么区别？",
+      "category": "AI",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "qps 达到峰值时,前端怎么扛",
+      "text": "QPS 达到峰值时，前端怎么扛？",
+      "category": "性能",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "rag 问答中,前端需要关注哪些问题",
+      "text": "RAG 问答中，前端需要关注哪些问题？",
+      "category": "AI",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "rsc 和 client components 怎么划分边界",
+      "text": "RSC 和 Client Components 怎么划分边界？",
+      "category": "React",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 19 的 `use()` 和传统 `useeffect` 请求数据有什么区别",
+      "text": "React 19 的 `use()` 和传统 `useEffect` 请求数据有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react compiler 出来后,还需要手写 `usememo` / `usecallback` 吗",
+      "text": "React Compiler 出来后，还需要手写 `useMemo` / `useCallback` 吗？",
+      "category": "React",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 中为什么不要把服务端返回的大对象直接塞进全局状态",
+      "text": "React 中为什么不要把服务端返回的大对象直接塞进全局状态？",
+      "category": "React",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "vite 为什么开发环境快?生产环境为什么还要打包",
+      "text": "Vite 为什么开发环境快？生产环境为什么还要打包？",
+      "category": "工程化",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "xss 和 csrf 的本质区别是什么",
+      "text": "XSS 和 CSRF 的本质区别是什么？",
+      "category": "安全",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "zustand,redux toolkit,context 分别适合什么状态",
+      "text": "Zustand、Redux Toolkit、Context 分别适合什么状态？",
+      "category": "React",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "promise.all`,`promise.allsettled`,`promise.race`,`promise.any` 有什么区别?真实业务怎么选",
+      "text": "`Promise.all`、`Promise.allSettled`、`Promise.race`、`Promise.any` 有什么区别？真实业务怎么选？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "monorepo 中前端包之间如何避免「幽灵依赖」",
+      "text": "monorepo 中前端包之间如何避免「幽灵依赖」？",
+      "category": "工程化",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "为什么不建议在一个微任务里递归创建微任务",
+      "text": "为什么不建议在一个微任务里递归创建微任务？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "依赖预构建为什么能解决 commonjs 和 esm 混用问题",
+      "text": "依赖预构建为什么能解决 CommonJS 和 ESM 混用问题？",
+      "category": "工程化",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端如何判断一个对象是不是「纯对象」?为什么不能只用 `typeof obj === \"object",
+      "text": "前端如何判断一个对象是不是「纯对象」？为什么不能只用 `typeof obj === \"object\"`？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端如何设计一个「水印防移除」方案",
+      "text": "前端如何设计一个「水印防移除」方案？",
+      "category": "安全",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端错误监控 sdk 应该采集哪些错误",
+      "text": "前端错误监控 SDK 应该采集哪些错误？",
+      "category": "性能",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何实现请求重试:指数退避 + jitter",
+      "text": "如何实现请求重试：指数退避 + Jitter？",
+      "category": "性能",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何防止 ai 生成的 markdown 内容造成 xss",
+      "text": "如何防止 AI 生成的 Markdown 内容造成 XSS？",
+      "category": "AI",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "宏任务,微任务,渲染三者的执行顺序是什么?`requestanimationframe` 在哪里",
+      "text": "宏任务、微任务、渲染三者的执行顺序是什么？`requestAnimationFrame` 在哪里？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "微前端为什么不直接用 iframe?qiankun 怎么做 js 隔离",
+      "text": "微前端为什么不直接用 iframe？qiankun 怎么做 JS 隔离？",
+      "category": "工程化",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写 `compose`,实现中间件洋葱模型",
+      "text": "手写 `compose`，实现中间件洋葱模型",
+      "category": "算法",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写并发控制器:最多同时执行 3 个请求",
+      "text": "手写并发控制器：最多同时执行 3 个请求",
+      "category": "算法",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "给一个很长的数组,如何分片渲染避免页面卡顿",
+      "text": "给一个很长的数组，如何分片渲染避免页面卡顿？",
+      "category": "算法",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "首屏 lcp 慢,怎么系统排查",
+      "text": "首屏 LCP 慢，怎么系统排查？",
+      "category": "性能",
+      "firstSeen": "2026-06-08",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai agent 工具调用过程,前端 ui 怎么设计才可信",
+      "text": "AI Agent 工具调用过程，前端 UI 怎么设计才可信？",
+      "category": "AI",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 生成代码的前端安全 review 应该看哪些点",
+      "text": "AI 生成代码的前端安全 Review 应该看哪些点？",
+      "category": "AI",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ant design 表格数据量大时卡顿,怎么优化",
+      "text": "Ant Design 表格数据量大时卡顿，怎么优化？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "babel,swc,esbuild 分别是什么?怎么选",
+      "text": "Babel、SWC、esbuild 分别是什么？怎么选？",
+      "category": "工程化",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "http 缓存中强缓存和协商缓存有什么区别",
+      "text": "HTTP 缓存中强缓存和协商缓存有什么区别？",
+      "category": "工程化",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "rag 答案如何在前端展示引用来源",
+      "text": "RAG 答案如何在前端展示引用来源？",
+      "category": "AI",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 是什么?它解决了什么问题",
+      "text": "React Fiber 是什么？它解决了什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react hooks 为什么不能写在条件语句里",
+      "text": "React Hooks 为什么不能写在条件语句里？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react query 解决了什么问题?和 redux 有什么区别",
+      "text": "React Query 解决了什么问题？和 Redux 有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react router 中嵌套路由和布局路由怎么设计",
+      "text": "React Router 中嵌套路由和布局路由怎么设计？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 中 state 更新是同步还是异步?为什么有时拿不到最新值",
+      "text": "React 中 state 更新是同步还是异步？为什么有时拿不到最新值？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 错误边界能捕获哪些错误?不能捕获哪些错误",
+      "text": "React 错误边界能捕获哪些错误？不能捕获哪些错误？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 页面输入框卡顿,怎么排查和优化",
+      "text": "React 页面输入框卡顿，怎么排查和优化？",
+      "category": "性能",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "redux toolkit 相比传统 redux 解决了什么问题",
+      "text": "Redux Toolkit 相比传统 Redux 解决了什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "redux,zustand,context 分别适合什么状态",
+      "text": "Redux、Zustand、Context 分别适合什么状态？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "sse 和 websocket 有什么区别?ai 输出为什么常用 sse",
+      "text": "SSE 和 WebSocket 有什么区别？AI 输出为什么常用 SSE？",
+      "category": "AI",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "typescript 中 `type` 和 `interface` 有什么区别?真实项目怎么选",
+      "text": "TypeScript 中 `type` 和 `interface` 有什么区别？真实项目怎么选？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "vite 插件的基本生命周期有哪些?如何写一个简单插件",
+      "text": "Vite 插件的基本生命周期有哪些？如何写一个简单插件？",
+      "category": "工程化",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "map` 和普通对象 `object` 有什么区别?为什么 lru 常用 `map",
+      "text": "`Map` 和普通对象 `Object` 有什么区别？为什么 LRU 常用 `Map`？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react.memo`,`usememo`,`usecallback` 分别解决什么问题",
+      "text": "`React.memo`、`useMemo`、`useCallback` 分别解决什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "unknown` 和 `any` 有什么区别?为什么更推荐 `unknown",
+      "text": "`unknown` 和 `any` 有什么区别？为什么更推荐 `unknown`？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "useeffect` 和 `uselayouteffect` 有什么区别",
+      "text": "`useEffect` 和 `useLayoutEffect` 有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端埋点 sdk 设计要注意什么",
+      "text": "前端埋点 SDK 设计要注意什么？",
+      "category": "工程化",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何设计一个可复用的业务弹窗组件",
+      "text": "如何设计一个可复用的业务弹窗组件？",
+      "category": "React",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何避免 ai 流式输出导致 react 高频渲染",
+      "text": "如何避免 AI 流式输出导致 React 高频渲染？",
+      "category": "性能",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "实现一个支持断线重连和消息去重的 sse 客户端",
+      "text": "实现一个支持断线重连和消息去重的 SSE 客户端",
+      "category": "AI",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写一个 `returntype` 工具类型",
+      "text": "手写一个 `ReturnType` 工具类型",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写并发限制调度器类 `scheduler",
+      "text": "手写并发限制调度器类 `Scheduler`",
+      "category": "算法",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写数组转树结构",
+      "text": "手写数组转树结构",
+      "category": "算法",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写防抖 debounce,并支持取消",
+      "text": "手写防抖 debounce，并支持取消",
+      "category": "算法",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "接口 qps 峰值高时,前端可以做什么",
+      "text": "接口 QPS 峰值高时，前端可以做什么？",
+      "category": "性能",
+      "firstSeen": "2026-06-10",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 应用里为什么常问 sse?它和普通 http 请求有什么关系",
+      "text": "AI 应用里为什么常问 SSE？它和普通 HTTP 请求有什么关系？",
+      "category": "AI",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 生成 markdown 实时渲染有什么难点",
+      "text": "AI 生成 Markdown 实时渲染有什么难点？",
+      "category": "AI",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ant design form 表单项很多时,如何优化性能",
+      "text": "Ant Design Form 表单项很多时，如何优化性能？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "mcp 和传统插件系统有什么区别?前端需要了解什么",
+      "text": "MCP 和传统插件系统有什么区别？前端需要了解什么？",
+      "category": "AI",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "rag 效果不好,前端能做哪些辅助优化",
+      "text": "RAG 效果不好，前端能做哪些辅助优化？",
+      "category": "AI",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 的\"双缓冲\"是什么",
+      "text": "React Fiber 的“双缓冲”是什么？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react query 的 `staletime` 和 `cachetime/gctime` 有什么区别",
+      "text": "React Query 的 `staleTime` 和 `cacheTime/gcTime` 有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react router 的 loader / action 解决了什么问题",
+      "text": "React Router 的 loader / action 解决了什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 中 suspense 解决了什么问题",
+      "text": "React 中 Suspense 解决了什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 中 key 的作用是什么?为什么不能随便用 index",
+      "text": "React 中 key 的作用是什么？为什么不能随便用 index？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 中受控组件和非受控组件有什么区别",
+      "text": "React 中受控组件和非受控组件有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 函数组件每次渲染时,函数为什么会重新执行?这会带来什么影响",
+      "text": "React 函数组件每次渲染时，函数为什么会重新执行？这会带来什么影响？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "redux toolkit 的 `createslice` 为什么可以直接修改 state",
+      "text": "Redux Toolkit 的 `createSlice` 为什么可以直接修改 state？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "redux 中 middleware 的作用是什么?异步请求为什么常放 middleware",
+      "text": "Redux 中 middleware 的作用是什么？异步请求为什么常放 middleware？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "token 放 localstorage,sessionstorage,cookie 各有什么风险",
+      "text": "Token 放 localStorage、sessionStorage、Cookie 各有什么风险？",
+      "category": "性能",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "typescript 中联合类型和交叉类型分别适合什么场景",
+      "text": "TypeScript 中联合类型和交叉类型分别适合什么场景？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "vite 开发阶段为什么快?webpack 有哪些优势",
+      "text": "Vite 开发阶段为什么快？Webpack 有哪些优势？",
+      "category": "工程化",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "xss 防御为什么不能只靠前端过滤",
+      "text": "XSS 防御为什么不能只靠前端过滤？",
+      "category": "性能",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "zustand 为什么能减少不必要渲染",
+      "text": "Zustand 为什么能减少不必要渲染？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "array.isarray`,`instanceof array`,`object.prototype.tostring.call` 判断数组有什么区别",
+      "text": "`Array.isArray`、`instanceof Array`、`Object.prototype.toString.call` 判断数组有什么区别？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "useeffect` 依赖数组为什么容易出 bug?怎么排查",
+      "text": "`useEffect` 依赖数组为什么容易出 bug？怎么排查？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "useref` 和 `usestate` 都能存值,区别是什么",
+      "text": "`useRef` 和 `useState` 都能存值，区别是什么？",
+      "category": "React",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "为什么不要滥用 `any`?用 `unknown` 怎么写更安全",
+      "text": "为什么不要滥用 `any`？用 `unknown` 怎么写更安全？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端如何避免请求重复发送",
+      "text": "前端如何避免请求重复发送？",
+      "category": "性能",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端性能监控中 fcp,lcp,cls,inp 分别是什么",
+      "text": "前端性能监控中 FCP、LCP、CLS、INP 分别是什么？",
+      "category": "工程化",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何写一个 babel 插件,把 `console.log` 删除",
+      "text": "如何写一个 Babel 插件，把 `console.log` 删除？",
+      "category": "工程化",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何统计前端长任务并上报",
+      "text": "如何统计前端长任务并上报？",
+      "category": "工程化",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何设计 ai 对话中的\"停止生成",
+      "text": "如何设计 AI 对话中的“停止生成”？",
+      "category": "AI",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写 react 风格的 `useprevious` hook",
+      "text": "手写 React 风格的 `usePrevious` Hook",
+      "category": "算法",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写 `promise.allsettled",
+      "text": "手写 `Promise.allSettled`",
+      "category": "算法",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写一个带缓存的异步请求函数",
+      "text": "手写一个带缓存的异步请求函数",
+      "category": "算法",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写一个简单事件总线 eventemitter",
+      "text": "手写一个简单事件总线 EventEmitter",
+      "category": "算法",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写节流 throttle,并支持 leading / trailing",
+      "text": "手写节流 throttle，并支持 leading / trailing",
+      "category": "算法",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "闭包常见内存泄漏场景有哪些",
+      "text": "闭包常见内存泄漏场景有哪些？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-11",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 对话中如何设计消息数据结构,兼容文本,工具调用,引用和错误",
+      "text": "AI 对话中如何设计消息数据结构，兼容文本、工具调用、引用和错误？",
+      "category": "AI",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 流式输出中,如何支持\"暂停 / 继续 / 重新生成",
+      "text": "AI 流式输出中，如何支持“暂停 / 继续 / 重新生成”？",
+      "category": "AI",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 生成代码时,前端如何做\"依赖安全\"提示",
+      "text": "AI 生成代码时，前端如何做“依赖安全”提示？",
+      "category": "AI",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ast 在前端工程里有哪些应用",
+      "text": "AST 在前端工程里有哪些应用？",
+      "category": "工程化",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "csp 能防什么?不能防什么",
+      "text": "CSP 能防什么？不能防什么？",
+      "category": "性能",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "context 为什么会有性能问题?怎么优化",
+      "text": "Context 为什么会有性能问题？怎么优化？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "rag 中 chunk 切分策略会影响前端展示吗",
+      "text": "RAG 中 chunk 切分策略会影响前端展示吗？",
+      "category": "AI",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 和 workflow 型 agent 有什么区别?前端 ui 展示有什么不同",
+      "text": "ReAct 和 Workflow 型 Agent 有什么区别？前端 UI 展示有什么不同？",
+      "category": "AI",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react error boundary 为什么不能捕获事件处理函数里的错误",
+      "text": "React Error Boundary 为什么不能捕获事件处理函数里的错误？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react hook form 为什么常被认为性能好?和受控表单有什么区别",
+      "text": "React Hook Form 为什么常被认为性能好？和受控表单有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react router 中 url state 为什么重要?哪些状态应该放 url",
+      "text": "React Router 中 URL state 为什么重要？哪些状态应该放 URL？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 中 ssr,csr,rsc 分别解决什么问题",
+      "text": "React 中 SSR、CSR、RSC 分别解决什么问题？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 应用里的状态应该如何分类?为什么不能所有状态都放 redux",
+      "text": "React 应用里的状态应该如何分类？为什么不能所有状态都放 Redux？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 的 render 阶段和 commit 阶段有什么区别",
+      "text": "React 的 render 阶段和 commit 阶段有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "react 组件库二次封装要注意什么",
+      "text": "React 组件库二次封装要注意什么？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "redux toolkit 和 zustand 怎么选",
+      "text": "Redux Toolkit 和 Zustand 怎么选？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "redux selector 有什么作用?为什么要 memoized selector",
+      "text": "Redux selector 有什么作用？为什么要 memoized selector？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "source map 在生产环境应该如何处理",
+      "text": "Source Map 在生产环境应该如何处理？",
+      "category": "工程化",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "tanstack query 中 `querykey` 设计有什么讲究",
+      "text": "TanStack Query 中 `queryKey` 设计有什么讲究？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "typescript 中类型守卫怎么写?为什么 ai 接口返回值要做类型守卫",
+      "text": "TypeScript 中类型守卫怎么写？为什么 AI 接口返回值要做类型守卫？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "vite 依赖预构建解决了什么问题",
+      "text": "Vite 依赖预构建解决了什么问题？",
+      "category": "工程化",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "object.is`,`===`,`samevaluezero` 有什么区别?map / set 用哪种规则",
+      "text": "`Object.is`、`===`、`SameValueZero` 有什么区别？Map / Set 用哪种规则？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "promise.race` 常用来做什么?如何处理请求超时",
+      "text": "`Promise.race` 常用来做什么？如何处理请求超时？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "usereducer` 什么时候比 `usestate` 更合适",
+      "text": "`useReducer` 什么时候比 `useState` 更合适？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "usetransition` 解决什么问题?和防抖有什么区别",
+      "text": "`useTransition` 解决什么问题？和防抖有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "什么是可选链 `?.` 和空值合并 `??`?和 `||` 有什么区别",
+      "text": "什么是可选链 `?.` 和空值合并 `??`？和 `||` 有什么区别？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "前端如何做接口降级和熔断",
+      "text": "前端如何做接口降级和熔断？",
+      "category": "性能",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "如何设计前端全站请求耗时统计工具",
+      "text": "如何设计前端全站请求耗时统计工具？",
+      "category": "工程化",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写 `promise.race",
+      "text": "手写 `Promise.race`",
+      "category": "算法",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写一个支持优先级的任务队列",
+      "text": "手写一个支持优先级的任务队列",
+      "category": "算法",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写一个简易虚拟列表核心计算函数",
+      "text": "手写一个简易虚拟列表核心计算函数",
+      "category": "算法",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写函数柯里化 curry",
+      "text": "手写函数柯里化 curry",
+      "category": "算法",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "手写深拷贝,支持循环引用",
+      "text": "手写深拷贝，支持循环引用",
+      "category": "算法",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "虚拟列表支持动态高度,难点在哪里",
+      "text": "虚拟列表支持动态高度，难点在哪里？",
+      "category": "性能",
+      "firstSeen": "2026-06-12",
+      "sources": [],
+      "count": 1
+    },
+    {
+      "hash": "ai 沙箱(sandbox)的作用是什么?有哪些实现方式",
+      "text": "AI 沙箱（Sandbox）的作用是什么？有哪些实现方式？",
+      "category": "AI",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "影刀AI前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai 编码工具使用 + vibe coding / spec coding 是什么",
+      "text": "AI 编码工具使用 + Vibe Coding / Spec Coding 是什么？",
+      "category": "AI",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "几乎每场",
+        "美团",
+        "字节前端",
+        "快手电商"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "http/2 和 http/3 有什么新特性?http/2 的队头堵塞怎么解决",
+      "text": "HTTP/2 和 HTTP/3 有什么新特性？HTTP/2 的队头堵塞怎么解决？",
+      "category": "网络",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度3.17",
+        "字节番茄",
+        "腾讯",
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "promise 的状态有哪些?状态流转是怎样的?promise 的状态不可变如何实现的",
+      "text": "Promise 的状态有哪些？状态流转是怎样的？Promise 的状态不可变如何实现的？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "阿里巴巴",
+        "字节TikTok",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 架构是什么?fiber 怎么终止和调和遍历",
+      "text": "React Fiber 架构是什么？Fiber 怎么终止和调和遍历？",
+      "category": "React",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度3.17",
+        "字节番茄",
+        "腾讯",
+        "字节前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react hooks 为什么不能在条件语句中使用?react hooks 的底层实现原理是什么",
+      "text": "React Hooks 为什么不能在条件语句中使用？React Hooks 的底层实现原理是什么？",
+      "category": "React",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "美团前端",
+        "字节TikTok",
+        "百度3.17",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse 和 websocket 的区别?为什么 ai 对话场景用 sse 而不用 websocket",
+      "text": "SSE 和 WebSocket 的区别？为什么 AI 对话场景用 SSE 而不用 WebSocket？",
+      "category": "网络",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "bilibili",
+        "腾讯前端",
+        "字节前端",
+        "字节抖音",
+        "京东",
+        "哈啰",
+        "快手电商",
+        "影刀AI"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse 断线后如何恢复对话?如何设计中止生成的功能",
+      "text": "SSE 断线后如何恢复对话？如何设计中止生成的功能？",
+      "category": "AI",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "影刀AI前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "webpack 和 vite 的区别?tree-shaking 的执行原理是什么",
+      "text": "Webpack 和 Vite 的区别？Tree-shaking 的执行原理是什么？",
+      "category": "工程化",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度3.17",
+        "小红书一",
+        "美团",
+        "字节抖音",
+        "字节前端",
+        "京东"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "flex: 1 代表什么?对应哪三个属性值",
+      "text": "flex: 1 代表什么？对应哪三个属性值？",
+      "category": "CSS",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节TikTok",
+        "阿里巴巴",
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "setstate 是同步还是异步?调用 setstate 之后 react 内部怎么处理",
+      "text": "setState 是同步还是异步？调用 setState 之后 React 内部怎么处理？",
+      "category": "React",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节番茄",
+        "拼多多",
+        "字节前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "usememo 和 usecallback 的区别?react.memo 和 usememo 分别代表什么",
+      "text": "useMemo 和 useCallback 的区别？React.Memo 和 useMemo 分别代表什么？",
+      "category": "React",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "小红书",
+        "快手电商"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "事件循环机制是怎样的?微任务执行完之后又有新的微任务会怎样",
+      "text": "事件循环机制是怎样的？微任务执行完之后又有新的微任务会怎样？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度3.17",
+        "字节前端",
+        "小红书一",
+        "快手前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "什么是 mcp?mcp 和 skills/a2a 的区别?agent 编排范式有哪些",
+      "text": "什么是 MCP？MCP 和 Skills/A2A 的区别？Agent 编排范式有哪些？",
+      "category": "AI",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节跳动",
+        "滴滴Agent",
+        "腾讯WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "什么是 rag?前端在 rag 架构中能做什么?rag 效果不好怎么优化",
+      "text": "什么是 RAG？前端在 RAG 架构中能做什么？RAG 效果不好怎么优化？",
+      "category": "AI",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "bilibili",
+        "滴滴Agent",
+        "AI应用开发"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "双 token 无感刷新 + 分页请求错乱如何解决",
+      "text": "双 Token 无感刷新 + 分页请求错乱如何解决？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节TikTok",
+        "腾讯前端",
+        "字节番茄",
+        "字节抖音",
+        "字节前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "实现 lru 缓存",
+      "text": "实现 LRU 缓存",
+      "category": "算法",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "美团",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "实现元素水平垂直居中的方式有哪些",
+      "text": "实现元素水平垂直居中的方式有哪些？",
+      "category": "CSS",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节跳动",
+        "京东",
+        "爱奇艺",
+        "海康威视"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "实现带最大并发数限制的 promise 调度器",
+      "text": "实现带最大并发数限制的 Promise 调度器",
+      "category": "算法",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节番茄",
+        "字节前端",
+        "字节抖音"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "微前端的 js 隔离方案有哪些?qiankun 是如何做 js 隔离的",
+      "text": "微前端的 JS 隔离方案有哪些？qiankun 是如何做 JS 隔离的？",
+      "category": "工程化",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "腾讯前端",
+        "阿里巴巴",
+        "字节前端",
+        "哔哩哔哩",
+        "吉比特"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "浏览器输入 url 到渲染的完整流程是什么?html 解析过程中遇到 js 会怎样",
+      "text": "浏览器输入 URL 到渲染的完整流程是什么？HTML 解析过程中遇到 JS 会怎样？",
+      "category": "网络",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "字节跳动",
+        "美团",
+        "百度3.17",
+        "字节前端",
+        "腾讯前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "虚拟列表/虚拟滚动如何实现?不定高虚拟列表怎么处理",
+      "text": "虚拟列表/虚拟滚动如何实现？不定高虚拟列表怎么处理？",
+      "category": "性能",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度3.17",
+        "小红书一",
+        "京东",
+        "字节抖音",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "闭包是什么?有哪些应用场景?闭包导致的内存泄漏怎么定位",
+      "text": "闭包是什么？有哪些应用场景？闭包导致的内存泄漏怎么定位？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度",
+        "阿里巴巴",
+        "字节前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "防抖和节流的区别和实现?防抖的应用场景",
+      "text": "防抖和节流的区别和实现？防抖的应用场景？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "百度",
+        "美团暑期前端",
+        "字节前端",
+        "腾讯前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "首屏加载优化方案有哪些?性能指标有哪些",
+      "text": "首屏加载优化方案有哪些？性能指标有哪些？",
+      "category": "性能",
+      "firstSeen": "2026-06-23",
+      "sources": [
+        "腾讯前端",
+        "字节前端",
+        "京东",
+        "字节TikTok"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai 编码工具使用 / vibe coding / spec coding",
+      "text": "AI 编码工具使用 / Vibe Coding / Spec Coding",
+      "category": "AI",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "几乎所有公司"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agent / react / mcp / skills / 工具调用",
+      "text": "Agent / ReAct / MCP / Skills / 工具调用",
+      "category": "AI",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "字节跳动",
+        "滴滴",
+        "腾讯 WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "bfc 触发条件和应用场景 / 三栏布局",
+      "text": "BFC 触发条件和应用场景 / 三栏布局",
+      "category": "CSS",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "小红书",
+        "字节抖音",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "http 各版本对比(1.0/1.1/2.0/3.0",
+      "text": "HTTP 各版本对比（1.0/1.1/2.0/3.0）",
+      "category": "网络",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "https 握手 / tls 加密 / 中间人攻击防范",
+      "text": "HTTPS 握手 / TLS 加密 / 中间人攻击防范",
+      "category": "网络",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "小红书",
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "js 数据类型 / null vs undefined / set/map/weakmap 应用场景",
+      "text": "JS 数据类型 / null vs undefined / Set/Map/WeakMap 应用场景",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "美团",
+        "阿里巴巴",
+        "快手",
+        "百度",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "lru 缓存(o(1) 时间复杂度",
+      "text": "LRU 缓存（O(1) 时间复杂度）",
+      "category": "算法",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "美团",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "promise & 异步 / 带最大并发数限制的 promise.all",
+      "text": "Promise & 异步 / 带最大并发数限制的 Promise.all",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "阿里巴巴",
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rag(检索增强生成)原理与优化",
+      "text": "RAG（检索增强生成）原理与优化",
+      "category": "AI",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "bilibili",
+        "滴滴",
+        "拓竹"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 18 / react 19 新特性",
+      "text": "React 18 / React 19 新特性",
+      "category": "React",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "字节跳动",
+        "京东",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 架构 / 调度 / setstate 流程",
+      "text": "React Fiber 架构 / 调度 / setState 流程",
+      "category": "React",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react hooks 原理与常用 hooks(usestate/useeffect/usecallback/usememo/useref",
+      "text": "React Hooks 原理与常用 Hooks（useState/useEffect/useCallback/useMemo/useRef）",
+      "category": "React",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "美团",
+        "字节 TikTok",
+        "百度",
+        "腾讯",
+        "京东",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "redux toolkit vs zustand 核心差异",
+      "text": "Redux Toolkit vs Zustand 核心差异",
+      "category": "React",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse vs websocket(2026 ai 对话场景必问",
+      "text": "SSE vs WebSocket（2026 AI 对话场景必问 ）",
+      "category": "网络",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "bilibili",
+        "腾讯",
+        "字节跳动",
+        "京东",
+        "哈啰",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ssr 原理 / hydration 不一致",
+      "text": "SSR 原理 / Hydration 不一致",
+      "category": "工程化",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "virtual dom / diff 算法核心思路",
+      "text": "Virtual DOM / Diff 算法核心思路",
+      "category": "React",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "美团",
+        "字节跳动",
+        "京东"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "webpack vs vite 核心区别 / tree-shaking 原理",
+      "text": "Webpack vs Vite 核心区别 / Tree-shaking 原理",
+      "category": "工程化",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "小红书",
+        "美团",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "this 指向 / 箭头函数 this / call/apply/bind 区别",
+      "text": "this 指向 / 箭头函数 this / call/apply/bind 区别",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "哈啰",
+        "字节 TikTok",
+        "字节番茄",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "事件循环 / 宏微任务执行顺序 + 输出题",
+      "text": "事件循环 / 宏微任务执行顺序 + 输出题",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "字节前端",
+        "小红书",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "原型链 / js 继承方式",
+      "text": "原型链 / JS 继承方式",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "阿里巴巴",
+        "快手",
+        "厦门中小厂",
+        "字节 TikTok"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "大文件分片上传 + 断点续传 + 秒传",
+      "text": "大文件分片上传 + 断点续传 + 秒传",
+      "category": "算法",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "强缓存 / 协商缓存",
+      "text": "强缓存 / 协商缓存",
+      "category": "网络",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "微前端(qiankun/wujie)/ 沙箱隔离原理",
+      "text": "微前端（Qiankun/Wujie）/ 沙箱隔离原理",
+      "category": "工程化",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "腾讯",
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "性能指标(lcp/fcp/cls/inp)及优化方向",
+      "text": "性能指标（LCP/FCP/CLS/INP）及优化方向",
+      "category": "性能",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "腾讯",
+        "字节跳动",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "浏览器输入 url 到渲染全过程",
+      "text": "浏览器输入 URL 到渲染全过程",
+      "category": "网络",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "字节跳动",
+        "美团",
+        "百度",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "移动端适配(rem/em/vw/vh/rpx",
+      "text": "移动端适配（rem/em/vw/vh/rpx）",
+      "category": "CSS",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "字节 TikTok",
+        "阿里巴巴",
+        "快手",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "虚拟列表/虚拟滚动实现 / 不定高虚拟列表",
+      "text": "虚拟列表/虚拟滚动实现 / 不定高虚拟列表",
+      "category": "性能",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "小红书",
+        "京东",
+        "字节跳动",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "闭包是什么?应用场景?闭包导致的内存泄漏怎么定位",
+      "text": "闭包是什么？应用场景？闭包导致的内存泄漏怎么定位？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "阿里巴巴",
+        "字节跳动",
+        "厦门中小厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "防抖/节流,防抖支持\"立即执行一次",
+      "text": "防抖/节流，防抖支持\"立即执行一次\"",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "百度",
+        "美团",
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "限制并发数 / 异步调度器(手写",
+      "text": "限制并发数 / 异步调度器（手写）",
+      "category": "算法",
+      "firstSeen": "2026-06-25",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "1 + 0.2 !== 0.3 的原因?如何解决",
+      "text": "1 + 0.2 !== 0.3 的原因？如何解决？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agent / react / mcp / skills 分别是什么?它们的关系",
+      "text": "Agent / ReAct / MCP / Skills 分别是什么？它们的关系？",
+      "category": "AI",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "AIDP",
+        "滴滴",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "bfc 是什么?触发条件?应用场景",
+      "text": "BFC 是什么？触发条件？应用场景？",
+      "category": "CSS",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "携程",
+        "小红书",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "commonjs 和 es module 的核心区别",
+      "text": "CommonJS 和 ES Module 的核心区别？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "flex 布局核心概念,flex: 1 是哪些属性的简写",
+      "text": "Flex 布局核心概念，flex: 1 是哪些属性的简写？",
+      "category": "CSS",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "携程",
+        "字节跳动",
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "markdown 安全渲染 + 防 xss",
+      "text": "Markdown 安全渲染 + 防 XSS",
+      "category": "项目经验",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "前端",
+        "番茄"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rag 是什么?效果不好怎么优化?ai 胡言乱语怎么办",
+      "text": "RAG 是什么？效果不好怎么优化？AI 胡言乱语怎么办？",
+      "category": "AI",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "bilibili",
+        "滴滴",
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 是什么?render 阶段和 commit 阶段有什么区别",
+      "text": "React Fiber 是什么？Render 阶段和 Commit 阶段有什么区别？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "番茄",
+        "前端",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react hooks 闭包陷阱是什么?怎么解决",
+      "text": "React Hooks 闭包陷阱是什么？怎么解决？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 中 setstate 是同步还是异步的",
+      "text": "React 中 setState 是同步还是异步的？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 为什么用 messagechannel 调度而不用 settimeout",
+      "text": "React 为什么用 MessageChannel 调度而不用 setTimeout？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "reconciler 如何遍历 fiber 树?为什么这样设计",
+      "text": "Reconciler 如何遍历 fiber 树？为什么这样设计？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse 与 websocket 的区别?为什么 chatgpt 用 sse",
+      "text": "SSE 与 WebSocket 的区别？为什么 ChatGPT 用 SSE？",
+      "category": "网络",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "bilibili",
+        "腾讯",
+        "字节跳动",
+        "京东",
+        "哈啰",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "vibe coding 和 spec coding 是什么",
+      "text": "Vibe Coding 和 Spec Coding 是什么？",
+      "category": "AI",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团",
+        "字节跳动",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "webpack 和 vite 有什么区别?vite 生产打包用什么",
+      "text": "Webpack 和 Vite 有什么区别？Vite 生产打包用什么？",
+      "category": "工程化",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "小红书",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "useeffect 和 uselayouteffect 的区别",
+      "text": "useEffect 和 useLayoutEffect 的区别？",
+      "category": "React",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "事件循环/宏任务微任务执行顺序 + 输出题",
+      "text": "事件循环/宏任务微任务执行顺序 + 输出题",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "前端",
+        "抖音",
+        "百度",
+        "小红书",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "代码性能分析:几十万行文本的 dom 渲染优化",
+      "text": "代码性能分析：几十万行文本的 DOM 渲染优化",
+      "category": "算法",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "前端性能指标有哪些?fcp/lcp/inp 怎么计算和采集",
+      "text": "前端性能指标有哪些？FCP/LCP/INP 怎么计算和采集？",
+      "category": "性能",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团",
+        "腾讯",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "大文件分片上传怎么实现",
+      "text": "大文件分片上传怎么实现？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "异步并发调度器(限制最大并发数",
+      "text": "异步并发调度器（限制最大并发数）",
+      "category": "算法",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动",
+        "前端",
+        "抖音"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "强缓存和协商缓存分别在什么阶段生效?各自需要配置哪些 http 字段",
+      "text": "强缓存和协商缓存分别在什么阶段生效？各自需要配置哪些 HTTP 字段？",
+      "category": "网络",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团",
+        "字节跳动",
+        "百度"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "怎么实现图片懒加载?intersectionobserver 为什么比监听 scroll 更好",
+      "text": "怎么实现图片懒加载？IntersectionObserver 为什么比监听 scroll 更好？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "京东",
+        "快手",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "查找字符串第一个不重复字符下标",
+      "text": "查找字符串第一个不重复字符下标",
+      "category": "算法",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "浏览器从渲染树到显示经历了哪些阶段?为什么光栅化用 gpu",
+      "text": "浏览器从渲染树到显示经历了哪些阶段？为什么光栅化用 GPU？",
+      "category": "网络",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "虚拟列表的实现原理?不定高虚拟列表怎么做",
+      "text": "虚拟列表的实现原理？不定高虚拟列表怎么做？",
+      "category": "性能",
+      "firstSeen": "2026-06-26",
+      "sources": [
+        "百度",
+        "小红书",
+        "字节跳动",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "bfc 的触发条件和应用场景",
+      "text": "BFC 的触发条件和应用场景？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动",
+        "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "http/2 多路复用原理?http/3 为什么用 udp(quic",
+      "text": "HTTP/2 多路复用原理？HTTP/3 为什么用 UDP（QUIC）？",
+      "category": "网络",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "lru 缓存",
+      "text": "LRU 缓存",
+      "category": "算法",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "mcp 是什么?mcp 和 skills 的区别",
+      "text": "MCP 是什么？MCP 和 Skills 的区别？",
+      "category": "AI",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动",
+        "滴滴 agent",
+        "腾讯 WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "promise.all / allsettled / race / any 的区别与适用场景",
+      "text": "Promise.all / allSettled / race / any 的区别与适用场景？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rag(检索增强生成)是什么?效果不好怎么优化",
+      "text": "RAG（检索增强生成）是什么？效果不好怎么优化？",
+      "category": "AI",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "bilibili",
+        "滴滴",
+        "每日八股"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 组件间通信有哪几种方式",
+      "text": "React 组件间通信有哪几种方式？",
+      "category": "React",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "redux toolkit 和 zustand 的核心差异?为什么现在更推荐 zustand",
+      "text": "Redux Toolkit 和 Zustand 的核心差异？为什么现在更推荐 Zustand？",
+      "category": "React",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse 和 websocket 的区别?为什么 chatgpt 用 sse",
+      "text": "SSE 和 WebSocket 的区别？为什么 ChatGPT 用 SSE？",
+      "category": "网络",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "bilibili",
+        "腾讯",
+        "字节跳动",
+        "京东",
+        "哈啰",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ssr 的原理是什么?hydration 不一致怎么处理",
+      "text": "SSR 的原理是什么？Hydration 不一致怎么处理？",
+      "category": "工程化",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "v8 引擎的垃圾回收机制(新生代/老生代)?weakmap 解决了什么内存泄漏问题",
+      "text": "V8 引擎的垃圾回收机制（新生代/老生代）？WeakMap 解决了什么内存泄漏问题？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "vibe coding / spec coding 是什么",
+      "text": "Vibe Coding / Spec Coding 是什么？",
+      "category": "AI",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团",
+        "字节前端",
+        "快手电商"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "pnpm 的幽灵依赖是怎么解决的",
+      "text": "pnpm 的幽灵依赖是怎么解决的？",
+      "category": "工程化",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "useeffect 和 uselayouteffect 的区别是什么",
+      "text": "useEffect 和 useLayoutEffect 的区别是什么？",
+      "category": "React",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "usestate 是同步还是异步",
+      "text": "useState 是同步还是异步？",
+      "category": "React",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "为什么 react 用 messagechannel 调度而不用 settimeout",
+      "text": "为什么 React 用 MessageChannel 调度而不用 setTimeout？",
+      "category": "网络",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "前端如何实现 ai 流式输出(打字机效果",
+      "text": "前端如何实现 AI 流式输出（打字机效果）？",
+      "category": "AI",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "bilibili",
+        "腾讯",
+        "字节跳动",
+        "京东",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "前端性能指标有哪些?lcp 怎么算?fcp 怎么采集",
+      "text": "前端性能指标有哪些？LCP 怎么算？FCP 怎么采集？",
+      "category": "性能",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "美团",
+        "腾讯前端",
+        "字节前端",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "多轮对话助手如何解决内存泄漏问题",
+      "text": "多轮对话助手如何解决内存泄漏问题？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "大文件分片上传怎么实现?断点续传 + 秒传",
+      "text": "大文件分片上传怎么实现？断点续传 + 秒传？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节抖音",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "实现带并发限制的 promise 调度器",
+      "text": "实现带并发限制的 Promise 调度器",
+      "category": "算法",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动",
+        "抖音",
+        "前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "微前端的样式隔离和 js 沙箱原理",
+      "text": "微前端的样式隔离和 JS 沙箱原理？",
+      "category": "工程化",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "手写深拷贝(处理循环引用 + map/set",
+      "text": "手写深拷贝（处理循环引用 + Map/Set）",
+      "category": "算法",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "阿里巴巴",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "虚拟 dom 存储在哪里?虚拟 dom 和真实 dom 哪个更高效",
+      "text": "虚拟 DOM 存储在哪里？虚拟 DOM 和真实 DOM 哪个更高效？",
+      "category": "React",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "虚拟滚动的原理?不定高虚拟列表怎么实现",
+      "text": "虚拟滚动的原理？不定高虚拟列表怎么实现？",
+      "category": "网络",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "腾讯",
+        "百度 3.17",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "闭包是什么?闭包导致的内存泄漏怎么定位",
+      "text": "闭包是什么？闭包导致的内存泄漏怎么定位？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "百度",
+        "阿里巴巴",
+        "字节前端"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "首屏加载优化做了哪些?prefetch/preload 的底层优先级",
+      "text": "首屏加载优化做了哪些？prefetch/preload 的底层优先级？",
+      "category": "性能",
+      "firstSeen": "2026-06-27",
+      "sources": [
+        "字节跳动",
+        "腾讯",
+        "京东"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai 对话的上下文管理(context window 优化)怎么做",
+      "text": "AI 对话的上下文管理（Context Window 优化）怎么做？",
+      "category": "AI",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "腾讯",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "bfc 是什么?如何触发?有什么用",
+      "text": "BFC 是什么？如何触发？有什么用？",
+      "category": "CSS",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "快手",
+        "小红书",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "esm 和 commonjs 的区别",
+      "text": "ESM 和 CommonJS 的区别？",
+      "category": "工程化",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "http/1.1,http/2,http/3 的核心差异",
+      "text": "HTTP/1.1、HTTP/2、HTTP/3 的核心差异？",
+      "category": "网络",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "mcp 和 function call 有什么区别?rag 和 mcp 是什么关系",
+      "text": "MCP 和 Function Call 有什么区别？RAG 和 MCP 是什么关系？",
+      "category": "AI",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动",
+        "腾讯",
+        "滴滴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "promise.all / race / allsettled / any 的区别",
+      "text": "Promise.all / race / allSettled / any 的区别？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "美团",
+        "阿里巴巴",
+        "海康威视"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 是什么?为什么要 fiber?两个阶段各做什么",
+      "text": "React Fiber 是什么？为什么要 Fiber？两个阶段各做什么？",
+      "category": "React",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动",
+        "百度",
+        "腾讯",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse 和 websocket 在 ai 流式输出场景下如何选型",
+      "text": "SSE 和 WebSocket 在 AI 流式输出场景下如何选型？",
+      "category": "AI",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "bilibili",
+        "腾讯",
+        "字节跳动",
+        "京东",
+        "哈啰",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "sse 断线重连时如何恢复上下文继续输出?如何避免重复输出和丢包",
+      "text": "SSE 断线重连时如何恢复上下文继续输出？如何避免重复输出和丢包？",
+      "category": "AI",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "webpack 和 vite 的核心区别",
+      "text": "Webpack 和 Vite 的核心区别？",
+      "category": "工程化",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "小红书",
+        "美团",
+        "字节跳动",
+        "京东"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "type 和 interface 的区别",
+      "text": "type 和 interface 的区别？",
+      "category": "TypeScript",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "高频通用题"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "usememo 和 usecallback 的区别?什么时候不该用 usememo",
+      "text": "useMemo 和 useCallback 的区别？什么时候不该用 useMemo？",
+      "category": "React",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "美团",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "usestate 的实现原理?为什么 hooks 不能在条件语句中调用",
+      "text": "useState 的实现原理？为什么 Hooks 不能在条件语句中调用？",
+      "category": "React",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "美团",
+        "字节跳动",
+        "百度"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "为什么 react 用 messagechannel 做调度而不是 settimeout",
+      "text": "为什么 React 用 MessageChannel 做调度而不是 setTimeout？",
+      "category": "React",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "事件循环中宏任务和微任务的执行顺序",
+      "text": "事件循环中宏任务和微任务的执行顺序？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "字节跳动",
+        "小红书",
+        "快手"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "从浏览器输入 url 到页面渲染的完整过程",
+      "text": "从浏览器输入 URL 到页面渲染的完整过程？",
+      "category": "网络",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动",
+        "美团",
+        "百度",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "强缓存和协商缓存的区别",
+      "text": "强缓存和协商缓存的区别？",
+      "category": "网络",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "手撕 lru 缓存",
+      "text": "手撕 LRU 缓存",
+      "category": "算法",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "美团",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "手撕防抖和节流",
+      "text": "手撕防抖和节流",
+      "category": "算法",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "美团",
+        "字节跳动",
+        "腾讯",
+        "京东"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "手撕限制并发数的异步调度器",
+      "text": "手撕限制并发数的异步调度器",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "流式 markdown 渲染中,ai 逐字输出时如何防止代码块截断闪烁",
+      "text": "流式 Markdown 渲染中，AI 逐字输出时如何防止代码块截断闪烁？",
+      "category": "AI",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "用户点击\"停止生成\",后端如何立即终止 llm 推理并释放 gpu/cpu 资源",
+      "text": "用户点击\"停止生成\"，后端如何立即终止 LLM 推理并释放 GPU/CPU 资源？",
+      "category": "AI",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "虚拟列表的实现原理",
+      "text": "虚拟列表的实现原理？",
+      "category": "性能",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "小红书",
+        "京东",
+        "字节跳动",
+        "哈啰"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "设计一个类型安全的状态机,描述 ai agent 的 思考→执行→观察→完成",
+      "text": "设计一个类型安全的状态机，描述 AI Agent 的 思考→执行→观察→完成",
+      "category": "算法",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "重排(reflow)和重绘(repaint)的区别?如何减少重排",
+      "text": "重排（Reflow）和重绘（Repaint）的区别？如何减少重排？",
+      "category": "网络",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "字节跳动",
+        "海康威视",
+        "百度",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "闭包是什么?有哪些应用场景",
+      "text": "闭包是什么？有哪些应用场景？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "百度",
+        "阿里巴巴",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "首屏加载优化有哪些方案",
+      "text": "首屏加载优化有哪些方案？",
+      "category": "性能",
+      "firstSeen": "2026-06-28",
+      "sources": [
+        "腾讯",
+        "字节跳动",
+        "京东",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agent 工作流(workflow)和智能体(agent)的核心区别",
+      "text": "Agent 工作流（Workflow）和智能体（Agent）的核心区别是什么？",
+      "category": "AI",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动",
+        "滴滴",
+        "腾讯WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agent 的四种核心设计模式(react/plan-and-execute/reflection/routing)",
+      "text": "Agent 的四种核心设计模式是什么？",
+      "category": "AI",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动",
+        "滴滴",
+        "腾讯WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "context engineering(上下文工程)在 agent 中怎么实践",
+      "text": "Context Engineering（上下文工程）在 Agent 中怎么实践？",
+      "category": "AI",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "mcp 的底层传输协议(stdio vs streamable http vs sse)",
+      "text": "MCP 的底层传输协议是什么？stdio、SSE 和 Streamable HTTP 有什么区别？",
+      "category": "AI",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动",
+        "滴滴",
+        "腾讯WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "前端 ai 项目选型拷问",
+      "text": "前端 AI 项目选型会被拷问哪些问题？",
+      "category": "AI",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "bilibili",
+        "滴滴",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 19 的调度系统相比 react 18 有什么变化",
+      "text": "React 19 的调度系统相比 React 18 有什么变化？",
+      "category": "React",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 合成事件(syntheticevent)和原生事件的区别与执行顺序",
+      "text": "React 合成事件（SyntheticEvent）和原生事件的区别与执行顺序？",
+      "category": "React",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "美团",
+        "阿里巴巴"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 19 中 messagechannel 在调度中的作用",
+      "text": "React 19 中 MessageChannel 在调度中的作用？为什么不选 setTimeout 或 rAF？",
+      "category": "React",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "js 超过 number 最大值的数怎么处理",
+      "text": "JS 超过 Number 最大值的数怎么处理？",
+      "category": "JavaScript",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "某公司"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "dns 协议原理与前端解析流程",
+      "text": "DNS 协议原理与前端解析流程？",
+      "category": "网络",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "某公司"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "web 应用中静态资源加载失败如何做降级处理",
+      "text": "Web 应用中静态资源加载失败如何做降级处理？",
+      "category": "工程化",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "某公司"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "站点一键换肤的实现方式有哪些",
+      "text": "站点一键换肤的实现方式有哪些？",
+      "category": "CSS",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "某公司"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "超时自动删除的 lru 缓存怎么实现",
+      "text": "超时自动删除的 LRU 缓存怎么实现？",
+      "category": "算法",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "crdt 和 ot 协同算法的比较",
+      "text": "CRDT 和 OT 协同算法的比较？",
+      "category": "项目经验",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "扫码登录的实现方式",
+      "text": "扫码登录的实现方式？",
+      "category": "网络",
+      "firstSeen": "2026-06-30",
+      "sources": [
+        "某公司"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai接口嵌套数据结构的typescript泛型与条件类型推导",
+      "text": "在定义AI接口返回的嵌套数据结构时，如何用TypeScript的泛型与条件类型实现灵活的类型推导？",
+      "category": "TypeScript",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "多家AI前端岗"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "ai接口动态变化字段的类型守卫与类型收缩策略",
+      "text": "当AI接口返回的字段可能因模型版本不同而动态变化时，如何设计类型守卫与类型收缩策略？",
+      "category": "TypeScript",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "多家AI前端岗"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "类型安全的prompt模板解析器(变量插值/类型校验/默认值)",
+      "text": "请用TypeScript实现一个类型安全的Prompt模板解析器，支持变量插值、类型校验与默认值？",
+      "category": "TypeScript",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "多家AI前端岗"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "流式输出缓冲区批量更新避免高频dom操作/_rxjs核心价值",
+      "text": "流式输出时，前端如何做缓冲区批量更新避免高频DOM操作？RxJS在这里的核心价值是什么？",
+      "category": "AI",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "腾讯CSIG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "usetransition与usedeferredvalue优化ai流式输出渲染性能",
+      "text": "如何用useTransition与useDeferredValue优化AI流式输出的渲染性能，避免主线程阻塞？",
+      "category": "React",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "多家AI前端岗"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "支持断线重连+消息去重的sse客户端设计",
+      "text": "设计一个支持断线重连+消息去重的SSE客户端，处理AI长文本生成中的网络抖动问题？",
+      "category": "AI",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "多家AI前端岗"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agent陷入死循环怎么办",
+      "text": "Agent 陷入死循环怎么办？",
+      "category": "AI",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "字节跳动",
+        "滴滴",
+        "腾讯WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "function call / mcp / skills 三者区别与关系",
+      "text": "Function Call、MCP、Skills 三者有什么区别？它们的关系是什么？",
+      "category": "AI",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "字节跳动",
+        "滴滴",
+        "腾讯WXG"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agentic rag是什么?和普通rag的区别",
+      "text": "Agentic RAG 是什么？和普通 RAG 有什么区别？",
+      "category": "AI",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "bilibili",
+        "滴滴",
+        "拓竹"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 19 调度系统相比 react 18 的变化/ensurerootisscheduled",
+      "text": "React 19 的调度系统相比 React 18 有什么变化？ensureRootIsScheduled 做了什么？",
+      "category": "React",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "字节跳动",
+        "美团"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react fiber 双缓存树(current/workinprogress)工作原理",
+      "text": "React Fiber 双缓存树（current ↔ workInProgress）的工作原理是什么？",
+      "category": "React",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "字节跳动",
+        "百度",
+        "腾讯"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "core web vitals 2026/inp替代fid的原因",
+      "text": "Core Web Vitals 2026 年的三大指标是什么？INP 替代 FID 的原因是什么？",
+      "category": "性能",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "美团",
+        "腾讯",
+        "字节跳动"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "手写once函数(记忆化第一次执行结果)",
+      "text": "手写 once 函数——输入一个函数，返回一个函数，只执行第一次并缓存结果？",
+      "category": "算法",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "拼多多"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "手写mypromisemap(数组/回调/最大并发数/返回结果数组)",
+      "text": "手写 myPromiseMap——输入一个数组、一个回调函数、一个最大并发数，返回结果数组？",
+      "category": "算法",
+      "firstSeen": "2026-07-03",
+      "sources": [
+        "拼多多"
+      ],
+      "count": 1
+    }
+  ]
+}
