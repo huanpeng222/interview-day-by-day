@@ -438,9 +438,10 @@
       "category": "算法",
       "firstSeen": "2026-06-02",
       "sources": [
-        "阿里淘天"
+        "阿里淘天",
+        "腾讯暑期提前批"
       ],
-      "count": 1
+      "count": 2
     },
     {
       "hash": "闭包经典题:settimeout + var/let 输出",
@@ -738,8 +739,10 @@
       "text": "React Compiler 出来后，还需要手写 `useMemo` / `useCallback` 吗？",
       "category": "React",
       "firstSeen": "2026-06-08",
-      "sources": [],
-      "count": 1
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 2
     },
     {
       "hash": "react 中为什么不要把服务端返回的大对象直接塞进全局状态",
@@ -931,9 +934,10 @@
       "category": "工程化",
       "firstSeen": "2026-06-10",
       "sources": [
-        "美团"
+        "美团",
+        "美团暑期一二面"
       ],
-      "count": 2
+      "count": 3
     },
     {
       "hash": "rag 答案如何在前端展示引用来源",
@@ -1747,9 +1751,10 @@
         "字节番茄",
         "腾讯",
         "字节前端",
-        "小红书"
+        "小红书",
+        "腾讯暑期提前批"
       ],
-      "count": 2
+      "count": 3
     },
     {
       "hash": "react hooks 为什么不能在条件语句中使用?react hooks 的底层实现原理是什么",
@@ -3931,6 +3936,367 @@
       "firstSeen": "2026-07-04",
       "sources": [
         "小红书"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "reactelement 是什么数据结构?为什么 diff 算法依赖它",
+      "text": "ReactElement 是什么数据结构？为什么 React 的 Diff 算法依赖它？",
+      "category": "React",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react 为什么废弃 componentwillmount/componentwillreceiveprops/componentwillupdate",
+      "text": "React 类组件为什么废弃了 componentWillMount、componentWillReceiveProps、componentWillUpdate？",
+      "category": "React",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "讲讲泛型,如果要通过泛型传入 string,希望推导结果也是 string,怎么做",
+      "text": "讲讲泛型：如果现在要通过泛型传入一个 string，希望推导出来的结果也是 string，怎么做？",
+      "category": "TypeScript",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "腾讯暑期提前批",
+        "字节跳动活水面"
+      ],
+      "count": 2
+    },
+    {
+      "hash": "http2 二进制帧丢失重传机制?tcp 怎么实现可靠传输",
+      "text": "HTTP/2 二进制帧如果丢失，重传机制是怎样的？TCP 是怎么实现可靠传输的？",
+      "category": "网络",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "腾讯暑期提前批"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "100层楼两个玻璃球找临界楼层最优解法",
+      "text": "一栋楼有100层，两个玻璃球，如何用最少尝试次数找到临界楼层？",
+      "category": "算法",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "腾讯暑期提前批"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "国际化开发前端如何判断用户当前语言?多语言工具原理",
+      "text": "国际化开发中，前端如何判断用户当前应该使用的语言？多语言工具的实现原理是什么？",
+      "category": "项目经验",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "腾讯暑期提前批"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "webview加载离线包方案下载调用链路?端侧方法如何注入web",
+      "text": "跨端架构中使用 WebView 加载离线包方案，下载调用链路是怎样的？端侧方法如何注入 Web？",
+      "category": "项目经验",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "腾讯暑期提前批"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "agent rules/skills沉淀方式?模型调用输入输出token成本对比",
+      "text": "Agent 的 Rules/Skills 是如何沉淀管理的？调用模型输入输出 Token 谁消耗更多？",
+      "category": "AI",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "腾讯暑期提前批"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "jsi如何让js与native同步调用?对比旧bridge序列化机制",
+      "text": "JSI 是如何让 JS 与 Native 之间实现同步调用的？相比旧 Bridge 的序列化机制本质区别是什么？",
+      "category": "React Native",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "fabric渲染器解决了paper无法解决的什么问题?为什么paper下starttransition不起作用",
+      "text": "Fabric 渲染器解决了 Paper 无法解决的什么问题？为什么 Paper 架构下 startTransition 不起作用？",
+      "category": "React Native",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "bridgeless 模式在 fabric+turbomodules 基础上还移除了什么",
+      "text": "Bridgeless 模式在 Fabric + TurboModules 基础上，还移除了什么？",
+      "category": "React Native",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "hermes v1 相比旧引擎带来哪些性能提升?为什么新架构必须依赖hermes",
+      "text": "Hermes V1 相比旧引擎带来哪些具体的性能提升？为什么新架构必须依赖 Hermes？",
+      "category": "React Native",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "turbomodules codegen生成类型安全绑定相比旧nativemodules反射机制区别",
+      "text": "TurboModules 的 TypeScript Codegen 生成类型安全绑定，相比旧 NativeModules 反射机制开发体验有什么不同？",
+      "category": "React Native",
+      "firstSeen": "2026-07-05",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "useeffect 依赖数组多个变量,其中一个变化是否整体重新执行",
+      "text": "useEffect 依赖数组里有多个变量，其中一个变化，整个副作用函数会重新执行吗？",
+      "category": "React",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "美团暑期前端一面"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react状态管理方案 context/redux/zustand/tanstack query 怎么选(分类组合框架)",
+      "text": "React 状态管理方案（Context/Redux/Zustand/TanStack Query）该怎么选？面试加分回答框架是什么？",
+      "category": "React",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "实现时间复杂度o(logn)的排序算法(陷阱题)",
+      "text": "实现一个时间复杂度为 O(log n) 的排序算法（比较排序理论下界陷阱题）",
+      "category": "算法",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "美团暑期前端一面"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "promise.allsettled 实际业务应用场景",
+      "text": "Promise.allSettled 的实际业务应用场景是什么？",
+      "category": "JavaScript",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "美团暑期前端一面"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "pnpm 硬链接+符号链接机制如何既提速又避免幽灵依赖",
+      "text": "pnpm 相比 npm/yarn，是怎么通过硬链接 + 符号链接机制既提速又避免幽灵依赖的？",
+      "category": "工程化",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "copilot和cursor体验上有什么本质区别",
+      "text": "Copilot 和 Cursor 这类 AI 编码工具，体验上有什么本质区别？",
+      "category": "AI",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "美团暑期前端一面"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react native 里为什么用 react 而不是原生视图描述语言写ui",
+      "text": "React Native 里为什么用 React（而不是原生视图描述语言）来写 UI？",
+      "category": "React Native",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "腾讯音乐"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "module federation是什么?和qiankun核心区别",
+      "text": "Module Federation 是什么？和 qiankun 这类微前端方案的核心区别是什么？",
+      "category": "工程化",
+      "firstSeen": "2026-07-06",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "react compiler编译时还是运行时工作?usememocache具体怎么起作用",
+      "text": "React Compiler 是在编译时还是运行时工作的？它生成的 useMemoCache 具体怎么起作用？",
+      "category": "React",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "大型列表渲染性能优化教科书式回答和顶级候选人回答差距",
+      "text": "大型列表渲染性能优化，教科书式回答（memo+useMemo+useCallback）和顶级候选人回答的差距在哪？",
+      "category": "React",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "lcp候选元素有哪些?为什么js渲染内容会拖慢lcp",
+      "text": "LCP 的候选元素有哪些？为什么 JS 渲染的内容会拖慢 LCP？",
+      "category": "性能",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "preload和prefetch核心区别?分别什么场景使用",
+      "text": "preload 和 prefetch 的核心区别是什么？分别在什么场景使用？",
+      "category": "性能",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "实习产出主要负责什么?ai拷打相关八股具体问什么",
+      "text": "你的实习产出主要负责什么？AI 拷打相关的八股具体会问什么？",
+      "category": "AI",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "字节跳动剪映活水面"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rn里ios.js/android.js文件后缀怎么生效?和platform.select怎么选",
+      "text": "React Native 里 .ios.js/.android.js 文件后缀是怎么生效的？和 Platform.select 相比该怎么选？",
+      "category": "React Native",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "flatlist的renderitem里为什么不建议直接写内联函数",
+      "category": "React Native",
+      "text": "FlatList 的 renderItem 里为什么不建议直接写内联函数？和列表性能优化有什么关系？",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rn新架构下fast refresh怎么保留组件状态应用代码修改?和hot reloading区别",
+      "text": "RN 新架构下 Fast Refresh 是怎么在保留组件状态的前提下应用代码修改的？和旧的 Hot Reloading 有什么区别？",
+      "category": "React Native",
+      "firstSeen": "2026-07-07",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "this指向判断优先级是什么?bind绑定函数被new调用this指向谁",
+      "text": "this 指向的判断优先级是什么？bind 绑定的函数被 new 调用时，this 到底指向谁？",
+      "category": "JavaScript",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "严格模式下对象方法提取独立函数传给settimeout回调this丢失怎么修复",
+      "text": "严格模式下，对象方法被提取成独立函数传给 setTimeout 作为回调，为什么 this 丢失？有几种修复方式？",
+      "category": "JavaScript",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "css grid的place-items:center是哪两个属性简写",
+      "text": "CSS Grid 的 place-items: center 是哪两个属性的简写？相比 Flex 居中在什么场景更简洁？",
+      "category": "CSS",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "cors和jsonp分别怎么实现跨域?为什么jsonp只能发get",
+      "text": "CORS 和 JSONP 分别是怎么实现跨域的？为什么 JSONP 只能发 GET 请求？",
+      "category": "网络",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "综合大厂"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "deepseek v3和r1核心区别?前端面试为什么问这个",
+      "text": "DeepSeek V3 和 R1 之间的核心区别是什么？前端面试为什么会问这个？",
+      "category": "AI",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "美团暑期前端一面"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rn新架构下shadow thread具体做什么?和js thread/main thread关系",
+      "text": "React Native 新架构下 Shadow Thread 具体做什么工作？和 JS Thread、Main Thread 是什么关系？",
+      "category": "React Native",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "React Native 岗通用"
+      ],
+      "count": 1
+    },
+    {
+      "hash": "rn应用如何减小包体积?proguard/hermes/tree-shaking分别在哪个环节起作用",
+      "text": "RN 应用如何减小包体积？Proguard、Hermes、Tree-shaking 分别在哪个环节起作用？",
+      "category": "React Native",
+      "firstSeen": "2026-07-08",
+      "sources": [
+        "React Native 岗通用"
       ],
       "count": 1
     }
